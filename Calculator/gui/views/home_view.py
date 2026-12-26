@@ -33,7 +33,7 @@ class HomeView(ctk.CTkFrame):
         
         ctk.CTkLabel(ea_card, text="⚠", font=(theme.FONT_FAMILY, 60), text_color=theme.WARNING).pack(pady=(20, 10))
         ctk.CTkLabel(ea_card, text="ERROR ANALYSIS", font=(theme.FONT_FAMILY, 20, "bold"), text_color=theme.TEXT_PRIMARY).pack(pady=(0, 10))
-        ctk.CTkLabel(ea_card, text="Analyze absolute/relative errors, signficant digits,\nTaylor series, and Condition Number.", 
+        ctk.CTkLabel(ea_card, text="Analyze absolute/relative errors, significant digits,\nTaylor series, and Condition Number.", 
                      font=(theme.FONT_FAMILY, 12), text_color=theme.TEXT_SECONDARY, justify="center").pack(pady=(0, 30))
         
         ctk.CTkButton(ea_card, text="SELECT", fg_color=theme.BG_PANEL, hover_color="#332B00", text_color=theme.WARNING,
@@ -65,7 +65,7 @@ class HomeView(ctk.CTkFrame):
         # Grid icon fake
         ctk.CTkLabel(ls_card, text="⊞", font=(theme.FONT_FAMILY, 60), text_color=theme.PURPLE).pack(pady=(20, 10))
         ctk.CTkLabel(ls_card, text="LINEAR SYSTEMS", font=(theme.FONT_FAMILY, 20, "bold"), text_color=theme.TEXT_PRIMARY).pack(pady=(0, 10))
-        ctk.CTkLabel(ls_card, text="Solve systems of linear equations using methods like\nGauss Elimination, LU Decomposition, etc.", 
+        ctk.CTkLabel(ls_card, text="Solve systems of linear equations using methods like\nLU Decomposition, Gauss-Seidel, etc.", 
                      font=(theme.FONT_FAMILY, 12), text_color=theme.TEXT_SECONDARY, justify="center").pack(pady=(0, 30))
         
         # Button has dark bg, purple border in the screenshot
