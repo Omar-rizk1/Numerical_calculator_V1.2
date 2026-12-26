@@ -1,57 +1,46 @@
-# NumericalMethods_calculator_V1.2
+# Numerical Methods Calculator
 
-A Python-based graphical calculator specifically designed for solving Numerical Methods problems. Unlike standard calculators, this application provides **detailed, step-by-step solutions and iteration tables**, making it an excellent tool for studying and verifying numerical analysis techniques.
+A desktop app that solves numerical analysis problems and shows the full working: every step, and a table of every iteration. Made for students who need to check how an answer was reached, not only what it is.
 
-Built with Python and a modern graphical user interface using `CustomTkinter`. Under the hood, it harnesses the power of `numpy` for robust matrix operations and `sympy` for symbolic mathematical expressions.
+![Home screen with three categories: error analysis, root finding and linear systems](docs/home.png)
 
----
+## What it solves
 
-## Features
+| Category | Methods |
+| --- | --- |
+| Root finding | Bisection, False Position, Newton-Raphson, Secant |
+| Linear systems | Doolittle LU, Thomas algorithm, Jacobi, Gauss-Seidel |
+| Error analysis | Absolute, relative and percentage error, significant digits, first-order Taylor, relative error of x and f(x), condition number |
 
-The calculator supports two main categories of numerical methods:
+## Example
 
-### 1. Root Finding Methods
-Solve for $f(x) = 0$ using iterative algorithms:
+Solving `x^3 - x - 1 = 0` with Newton-Raphson, starting at 1.5, takes four iterations:
 
-- **Bisection Method:** Bracket-based root finding technique.  
-- **False Position:** Bracket-based method leveraging linear interpolation.  
-- **Newton-Raphson Method:** Open method utilizing first-order derivatives evaluated via symbolic differentiation.  
-- **Secant Method:** Open method using secant lines for approximation.  
+![Results screen showing the root 1.3247 and a table of four iterations](docs/results.png)
 
----
+## Run it
 
-### 2. Linear Systems
-Solve systems of linear equations ($Ax = b$):
-
-- **Doolittle LU Decomposition:** Direct method separating the matrix into Lower and Upper triangular matrices.  
-- **Thomas Algorithm:** Highly efficient direct method specialized for tridiagonal matrix systems.  
-- **Jacobi Iteration:** Iterative method for diagonally dominant systems.  
-- **Gauss-Seidel Iteration:** Improved iterative method utilizing updated values immediately.  
-
----
-
-### Code Structure
-```bash
-├── app.py
-├── gui/
-│   ├── main_window.py
-│   ├── home_view.py
-│   ├── input_view.py
-│   └── ...
-├── methods/
-│   ├── root_finding.py
-│   ├── linear_systems.py
-│   └── errors.py
-```
-## Installation
-
-### Prerequisites
-Make sure you have **Python 3.8+** installed on your system.
-
-### Install Dependencies
-
-Clone this repository and install the required Python packages using:
+You need Python 3.8 or newer.
 
 ```bash
+git clone https://github.com/Omar-rizk1/Numerical_calculator_V1.2.git
+cd Numerical_calculator_V1.2/Calculator
 pip install -r requirements.txt
+python app.py
 ```
+
+On Linux, install Tkinter first: `sudo apt install python3-tk`
+
+## How the code is organized
+
+```text
+Calculator/
+├── app.py        starts the app
+├── gui/          windows, views and theme
+└── methods/      the math, separate from the interface
+    ├── root_finding.py
+    ├── linear_systems.py
+    └── errors.py
+```
+
+Built with CustomTkinter, NumPy and SymPy.
